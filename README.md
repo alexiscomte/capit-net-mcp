@@ -12,7 +12,7 @@
 **Remote MCP endpoint (Streamable HTTP):** `https://mcp-capit.capit.net/mcp`
 **Platform:** [https://capit.net](https://capit.net)
 
-Official remote Model Context Protocol (MCP) connector for **CAPIT.NET** customers. Signed in with **OAuth 2.1 + PKCE** (`auth.capit.net`), it gives your AI assistant **82 tools** to run your CAPIT services: chat spaces and chatbots, forums, messaging, photo albums, SCAM widgets, the Countries & cities API, orders and studies, plus **Jeanne**, the CAPIT assistant.
+Official remote Model Context Protocol (MCP) connector for **CAPIT.NET** customers. Signed in with **OAuth 2.1 + PKCE** (`auth.capit.net`), it gives your AI assistant **85 tools** to run your CAPIT services: chat spaces and chatbots, forums, messaging, photo albums, SCAM widgets and our fraud database, the Countries & cities API, orders and studies, plus **Jeanne**, the CAPIT assistant.
 
 ---
 
@@ -44,7 +44,7 @@ Sign in with your existing **CAPIT.NET account** (the connector never creates an
 
 ---
 
-## Tools (82)
+## Tools (85)
 
 Every tool declares the standard MCP safety annotations (`readOnlyHint`, `destructiveHint`), so your client asks for confirmation before it writes or deletes. The full list is in [DOCUMENTATION.md](DOCUMENTATION.md).
 
@@ -56,7 +56,7 @@ Every tool declares the standard MCP safety annotations (`readOnlyHint`, `destru
 | Mail | 5 | Your mailboxes, plans, wallet, assistant credits, mailbox settings |
 | Countries & cities API | 4 | List, create and revoke API keys, subscription state |
 | Photo albums | 22 | Albums and photos, comments, reactions, access requests and grants, alerts, reports |
-| SCAM | 3 | Widget state, create and edit your widgets |
+| SCAM | 6 | Search our fraud database (55,000 fake listings since 2003: emails, IPs, aliases, scores), check an email, database statistics; widget state, create and edit your widgets |
 | CAPIT.NET | 5 | Orders and deliverables, subscription state, comment a study |
 
 **Safety by design**
@@ -81,7 +81,7 @@ Adresse du serveur (Streamable HTTP) : `https://mcp-capit.capit.net/mcp` — con
 - **Gemini CLI** : `gemini extensions install https://github.com/alexiscomte/capit-net-mcp` · **Antigravity** : `serverUrl` dans `mcp_config.json`.
 - **Cursor, VS Code, Windsurf, Grok, Mistral, Perplexity** : ajouter un serveur MCP distant avec la même adresse.
 
-### Outils (82)
+### Outils (85)
 
 - **Compte et données publiques** : identité CAPIT, recherche de villes, géographie, fichiers, études, vérificateur d'adresse IP, **Jeanne** (l'assistante de CAPIT).
 - **Chat et chatbots** : mes espaces, membres, file de modération, journal, export, création et réglages, décisions, chatbots.
@@ -89,7 +89,7 @@ Adresse du serveur (Streamable HTTP) : `https://mcp-capit.capit.net/mcp` — con
 - **Messagerie** : espaces, formules, portefeuille, crédits de l'assistant, réglages.
 - **API Pays et villes** : clés d'API, état de l'abonnement.
 - **Albums photo** : albums, photos, commentaires, réactions, demandes d'accès, alertes.
-- **SCAM** : état et widgets.
+- **SCAM** : recherche dans la base des fausses annonces (55 000 depuis 2003 : e-mails, IP, pseudos, scores), vérification d'un e-mail, statistiques ; état et widgets.
 - **CAPIT.NET** : commandes, livrables, abonnement, commentaire d'une étude.
 
 Les outils d'écriture sont annotés (`readOnlyHint`, `destructiveHint`) ; les suppressions se font en deux temps. Aucun paiement ni création de compte par le connecteur.

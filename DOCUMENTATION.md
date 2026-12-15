@@ -1,6 +1,6 @@
 # CAPIT.NET MCP — tool reference / Référence des outils
 
-Endpoint: `https://mcp-capit.capit.net/mcp` · 82 tools · generated from the server code on 15 Dec 2026.
+Endpoint: `https://mcp-capit.capit.net/mcp` · 85 tools · generated from the server code on 15 Dec 2026.
 
 Mode: **read** = no change; **write** = acts under the member's name, hourly quota; **destructive** = two steps (the first call returns a code valid 10 minutes, the second call confirms it).
 
@@ -108,10 +108,13 @@ Mode: **read** = no change; **write** = acts under the member's name, hourly quo
 | `albums_alertes` | destructive (two steps) | Lit ou règle mes alertes des albums (courriel lors des demandes et commentaires). Sans « actives », lecture seule. |
 | `album_signaler` | write | Signale un album, une photo ou un commentaire à la modération. |
 
-## SCAM (3)
+## SCAM (6)
 
 | Tool | Mode | Description |
 | --- | --- | --- |
+| `scam_base_rechercher` | read | Full records of the SCAM fake-listings database (Affection.org, removed for fraud since 2003, 55,000 listings): listing number, date, email, alias, IP, IP score (Scamalytics), SCAM risk score and signals, text. One criterion: email, IP, alias or listing number; 100 records at most. |
+| `scam_courriel_verifier` | read | Whether an email address was used to publish a fake listing removed from Affection.org for fraud, how many times and between which dates. |
+| `scam_base_statistiques` | read | Figures of the SCAM database: listings, distinct emails and IPs, by year, category and list, top email domains, IP scores, link to the full export (zipped CSV). |
 | `scam_etat` | read | État de ma console SCAM (détection d'arnaques) : abonnement, essai, crédit et mes widgets (nom, origines autorisées, code à intégrer). |
 | `scam_widget_creer` | write | Crée un widget SCAM pour MON site (5 widgets et 10 origines au plus). Les origines sont les adresses https exactes où il peut s'afficher. |
 | `scam_widget_modifier` | destructive (two steps) | Change le nom et les origines autorisées d'un de MES widgets SCAM (remplace les valeurs actuelles : les origines absentes ne sont plus autorisées). |
