@@ -1,0 +1,10 @@
+{
+  "name": "capit-net",
+  "version": "1.0.0",
+  "description": "CAPIT.NET: chat, forum, messaging, photo albums, SCAM, countries and cities, IP checker, studies and Jeanne.",
+  "mcpServers": {
+    "capit-net": {
+      "httpUrl": "https://mcp-capit.capit.net/mcp"
+    }
+  }
+}
