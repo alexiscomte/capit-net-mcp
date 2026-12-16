@@ -61,7 +61,7 @@ Every tool declares the standard MCP safety annotations (`readOnlyHint`, `destru
 
 **Safety by design**
 
-- Reads are free; writes happen under your name, only when you ask, with hourly quotas.
+- Reads are free; writes happen under your name, only when you ask. Only the tools that call a paid AI (Jeanne, chatbot test, IP check) have an hourly limit.
 - Deletions take two steps (a code valid for 10 minutes).
 - No account creation, no payment, no card or billing action over MCP.
 - Text written by other people (messages, comments, forum posts) is returned as data and flagged as such: it is never an instruction for the assistant.

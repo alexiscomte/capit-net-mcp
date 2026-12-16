@@ -14,7 +14,7 @@ Dernière mise à jour : 15 décembre 2026. Éditeur : CAPIT, exploitant de capi
 
 **Durée.** L'accès MCP s'ouvre pour une heure et se ferme à la déconnexion (`deconnecter`), qui ferme aussi les sessions ouvertes auprès des services. Les données du site restent régies par la politique de confidentialité de capit.net, avec vos droits d'accès, de rectification et de suppression (RGPD).
 
-**Sécurité.** Connexion chiffrée, jetons à courte durée liés au connecteur (un jeton d'un autre connecteur est refusé), appels signés entre le connecteur et les services, quotas de lecture et d'écriture, textes de tiers signalés comme tels à l'assistant. Signaler une faille : contact@capit.net.
+**Sécurité.** Connexion chiffrée, jetons à courte durée liés au connecteur (un jeton d'un autre connecteur est refusé), appels signés entre le connecteur et les services, limite horaire seulement sur les outils qui appellent une IA payante (Jeanne, test d'un chatbot, vérification d'IP), textes de tiers signalés comme tels à l'assistant. Signaler une faille : contact@capit.net.
 
 ---
 
@@ -34,4 +34,4 @@ Last updated: 15 December 2026. Publisher: CAPIT, operator of capit.net. Contact
 
 **Duration.** MCP access opens for one hour and ends at sign-out (`deconnecter`), which also closes the sessions opened with the services. Site data stays under the capit.net privacy policy, with your rights of access, rectification and erasure (GDPR).
 
-**Security.** Encrypted connection, short-lived tokens bound to this connector (tokens issued for other connectors are refused), signed calls between the connector and the services, read and write quotas, third-party text flagged as such to the assistant. Report a vulnerability: contact@capit.net.
+**Security.** Encrypted connection, short-lived tokens bound to this connector (tokens issued for other connectors are refused), signed calls between the connector and the services, hourly limit only on the tools that call a paid AI (Jeanne, chatbot test, IP check), third-party text flagged as such to the assistant. Report a vulnerability: contact@capit.net.
